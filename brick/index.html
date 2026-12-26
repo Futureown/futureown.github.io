@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brick Roguelite: Help &amp; Contact</title>
+<style>
+/* Gemeinsames Aussehen der beiden Seiten.
+   Ohne geladene Schriften und ohne Bibliotheken: Diese Seiten müssen überall
+   funktionieren, auch offline und in jedem Prüf-Browser bei Apple. */
+:root {
+  --ink: #1c1c1e;
+  --muted: #6c6c70;
+  --page: #ffffff;
+  --rule: rgba(0, 0, 0, 0.12);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #f2f2f7;
+    --muted: #9b9ba0;
+    --page: #000000;
+    --rule: rgba(255, 255, 255, 0.16);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 48px 20px 96px;
+  background: var(--page);
+  color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+main { max-width: 42rem; margin: 0 auto; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25em; letter-spacing: -0.02em; }
+/* „Datenschutzerklärung" ist zwanzig Zeichen lang und passt auf einem schmalen
+   iPhone nicht in eine Zeile. Trennen statt über den Rand laufen lassen – und
+   auf kleinen Geräten eine Stufe kleiner. */
+h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
+@media (max-width: 26rem) {
+  body { padding: 32px 16px 72px; }
+  h1 { font-size: 1.55rem; }
+}
+h2 { font-size: 1.25rem; margin: 2.5em 0 .5em; letter-spacing: -0.01em; }
+h3 { font-size: 1rem; margin: 1.75em 0 .4em; }
+p, li { margin: 0 0 .9em; }
+ul { padding-left: 1.2em; }
+a { color: inherit; text-decoration-color: var(--muted); text-underline-offset: 3px; }
+.lead { color: var(--muted); margin-bottom: 2.5em; }
+.rule { border: 0; border-top: 1px solid var(--rule); margin: 4em 0 3em; }
+.note {
+  border-left: 3px solid var(--rule);
+  padding: .1em 0 .1em 1em;
+  color: var(--muted);
+}
+footer { color: var(--muted); font-size: .9rem; margin-top: 4em; }
+[lang="de"] h1 { font-size: 1.6rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Brick Roguelite</h1>
+<p class="lead">Help and contact. · <a href="#de" lang="de" hreflang="de">Deutsche Fassung ↓</a></p>
+
+<p>Aim, let go and watch your balls smash the blocks. Every turn the blocks move
+one row closer to the floor – how many waves can you survive?</p>
+
+<h2>Something not working?</h2>
+<p>Write to me, and please include your device, its system version, what you did
+and what happened.</p>
+<p><a href="mailto:futureown.info@gmail.com?subject=Brick%20Roguelite">futureown.info@gmail.com</a></p>
+
+<h2>Frequently asked questions</h2>
+
+<h3>How do I aim and shoot?</h3>
+<p>Drag your finger to aim and let go to shoot. To cancel, let go below the ball. On
+a computer, aim with the mouse and click, or use A and D to aim and the space bar
+to shoot. You can replay the introduction any time: Settings → General →
+Tutorial.</p>
+
+<h3>How do I get more balls?</h3>
+<p>Hit the green rings marked “+1”. Each one gives you an extra ball from the next
+turn on.</p>
+
+<h3>What happens every ten waves?</h3>
+<p>Every tenth wave is a boss wave: an almost completely filled row of stronger
+blocks.</p>
+
+<h3>What are gems for?</h3>
+<p>Breaking three or more blocks in one turn fills the gem bar. A full bar earns
+one gem. After a game over you can spend gems to clear the bottom three rows and
+keep playing. The price doubles each time within the same run. Gems are kept
+between runs and cannot be bought.</p>
+
+<h3>Where did my items go?</h3>
+<p>Items such as the fireball belong to the current run. If you use gems to keep
+playing after a game over, you keep them. When the run ends or you start a new
+game, they are gone.</p>
+
+<h3>Is my run saved?</h3>
+<p>Yes, at the start of every turn. If you close the game, tap “Continue” next
+time.</p>
+
+<h3>Do I need internet?</h3>
+<p>No. The app works completely offline.</p>
+
+<h3>Can I move my progress to another device?</h3>
+<p>There is no sync. Your progress is stored on your device only, and deleting the
+app deletes it too.</p>
+
+<hr class="rule">
+
+<div lang="de" id="de">
+<h1>Brick Roguelite: Hilfe und Kontakt</h1>
+
+<p>Zielen, loslassen und zusehen, wie deine Bälle die Blöcke zerlegen. Nach jedem
+Zug rücken die Blöcke eine Reihe näher an den Boden – wie viele Wellen schaffst
+du?</p>
+
+<h2>Etwas funktioniert nicht?</h2>
+<p>Schreib mir. Hilfreich sind dabei: welches Gerät, welche Systemversion, was du
+getan hast und was passiert ist.</p>
+<p><a href="mailto:futureown.info@gmail.com?subject=Brick%20Roguelite">futureown.info@gmail.com</a></p>
+
+<h2>Häufige Fragen</h2>
+
+<h3>Wie ziele und schieße ich?</h3>
+<p>Zum Zielen den Finger ziehen, zum Schießen loslassen. Zum Abbrechen unterhalb
+des Balls loslassen. Am Computer zielst du mit der Maus und klickst, oder du zielst
+mit A und D und schießt mit der Leertaste. Die Einführung kannst du jederzeit
+wiederholen: Einstellungen → Allgemein → Tutorial.</p>
+
+<h3>Wie bekomme ich mehr Bälle?</h3>
+<p>Triff die grünen Ringe mit „+1“. Jeder gibt dir ab dem nächsten Zug einen Ball
+mehr.</p>
+
+<h3>Was passiert alle zehn Wellen?</h3>
+<p>Jede zehnte Welle ist eine Boss-Welle: eine fast komplett gefüllte Reihe mit
+stärkeren Blöcken.</p>
+
+<h3>Wofür sind Gems?</h3>
+<p>Zerstörst du drei oder mehr Blöcke in einem Zug, füllt sich die Gem-Leiste. Eine
+volle Leiste gibt einen Gem. Nach einem Game Over kannst du mit Gems die untersten
+drei Reihen freiräumen und weiterspielen. Der Preis verdoppelt sich mit jedem Mal
+im selben Run. Gems bleiben über alle Runs erhalten und sind nicht käuflich.</p>
+
+<h3>Wo sind meine Items hin?</h3>
+<p>Items wie der Feuerball gehören zum laufenden Run. Spielst du nach einem Game Over
+mit Gems weiter, behältst du sie. Endet der Run oder startest du ein neues Spiel,
+sind sie weg.</p>
+
+<h3>Wird mein Run gespeichert?</h3>
+<p>Ja, zu Beginn jedes Zugs. Hast du das Spiel geschlossen, tippe beim nächsten Mal
+auf „Fortsetzen“.</p>
+
+<h3>Brauche ich Internet?</h3>
+<p>Nein. Die App funktioniert vollständig ohne Internet.</p>
+
+<h3>Kann ich meinen Fortschritt auf ein anderes Gerät mitnehmen?</h3>
+<p>Eine Synchronisierung gibt es nicht. Dein Fortschritt liegt nur auf deinem Gerät.
+Löschst du die App, ist auch er weg.</p>
+</div>
+
+<footer>
+  <p><a href="privacy.html">Privacy Policy / Datenschutzerklärung</a></p>
+</footer>
+
+</main>
+</body>
+</html>
